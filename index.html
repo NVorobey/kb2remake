@@ -64,6 +64,8 @@
   </div>
   <noscript>Для гри потрібен JavaScript.</noscript>
   <script type="module" src="js/main.js"></script>
+  <!-- Статистика відвідувань (див. js/stats.js). async — гра не чекає на сторонній сервер; data-domains — локальні запуски не рахуються. -->
+  <script async src="https://cloud.umami.is/script.js" data-website-id="dcaef827-af3f-49c4-83c8-abeda585d6db" data-domains="nvorobey.github.io"></script>
   <script>
     // Свіжа версія після кожного оновлення сайту (див. sw.js).
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
